@@ -1,0 +1,57 @@
+cuda: 0
+bn: True
+learning_rate1: 0.02
+learning_rate2: 0.01
+learning_rate_decay: 0.0001
+
+alpha: 0.05
+beta: 15
+gamma1: 20
+lambda_reg1: 35
+lambda_reg2: 20
+repre_obs_layer_sizes: [90,50,20]
+repre_rct_layer_sizes: [10,10]
+pre_tre_rct_layer_size: [120,40,20]
+pre_con_rct_layer_size: [120,40,20]
+pre_tre_obs_layer_size: [90,20,12]
+pre_con_obs_layer_size: [90,20,12]
+lambda_rct: 0.1
+lambda_repre: 0.2
+
+
+
+
+
+# cuda: 0
+# bn: True
+# learning_rate1: 0.02
+# learning_rate2: 0.01
+# learning_rate_decay: 0.0001
+
+# alpha : 0.01
+# beta: 15
+# gamma1: 5
+# lambda_reg1: 35
+# lambda_reg2: 20
+# repre_obs_layer_sizes: [90,50,20]
+# repre_rct_layer_sizes: [10,10]
+# pre_tre_rct_layer_size: [120,40,20]
+# pre_con_rct_layer_size: [120,40,20]
+# pre_tre_obs_layer_size: [90,20,12]
+# pre_con_obs_layer_size: [90,20,12]
+# # repre_obs_layer_sizes: [10]
+# # repre_rct_layer_sizes: [10]
+# # pre_tre_rct_layer_size: [10]
+# # pre_con_rct_layer_size: [10]
+# # pre_tre_obs_layer_size: [10]
+# # pre_con_obs_layer_size: [10]
+# lambda_rct: 0.1
+# lambda_repre: 0.1
+
+
+
+# # step 1
+# #The ATE_IN metric: 0.23466±0.20913
+# #The PEHE_IN metric: 1.76354±0.01698
+# #The ATE_OUT metric: 0.22379±0.22204
+# #The PEHE_OUT metric: 1.57072±0.04512

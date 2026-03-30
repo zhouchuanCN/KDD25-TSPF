@@ -1,0 +1,37 @@
+gamma : 1
+eps : 0.1
+# robustness certification
+robustness: False
+testing: False
+
+# Detailed Experiment
+stop: False
+data_id: 15
+covariate: 'generation'
+k: 2
+loss_type: 0
+checkpoint_dir: 'saved'
+epochs1 : 200 # 100,0.05
+epochs2: 200
+epochs : 100
+min_lr : 1.1e-8
+train_batch_size : 64 # 64
+eval_batch_size : 64
+optimizer : adam
+#learning_rate : 0.001
+weight_decay : 0.0001
+momentum : 0.9
+nesterov : True
+use_weight : False
+verbose : 1
+valid_metric_bigger: True
+splits: 0.8/0.1/0.1
+valid_ratio: 0.1
+unif_ratio: 0.1
+rct_ratio : 0.02
+n_epochs_print : 50
+seed: 2022
+reproducibility: True
+clip_grad_norm: 0.5 #0.5
+eval_step: 1
+stopping_step: 50

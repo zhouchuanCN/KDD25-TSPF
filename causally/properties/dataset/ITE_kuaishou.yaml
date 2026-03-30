@@ -1,0 +1,8 @@
+splits: 0.63/0.27/0.1
+t_field: treatment
+x_field: [x0,x1,x2,x3,x4,x5,x6]
+v_field: [v0,v1,v2,v3,v4,v5]
+uid_field: user_id
+vid_field: item_id
+yf_field: yf
+ycf_field: ycf
